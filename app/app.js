@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.0.0', N = window.LanceAndroid, WEB = !!N.web, $ = id => document.getElementById(id), main = $('main'), panel = $('panel');
+const VERSION = '1.0.1', N = window.LanceAndroid, WEB = !!N.web, $ = id => document.getElementById(id), main = $('main'), panel = $('panel');
 let CASES = [], FOUND = { when: '', found: [], known: {} }, D = null, MAIL = '', tab = 'home', job = null, idle = 0, busySearch = '';
 
 // ---- small tools ----
@@ -83,7 +83,7 @@ function home() {
   const r = ready(), done = D.rows.filter(x => /^(Filed|Sent)$/.test(x.status)).length, news = fresh(), next = r.find(c => c.due), wait = D.rows.filter(x => x.status === 'Needs you').length;
   return h('div.stack', h('div.brand', h('img', { src: 'logo.svg', alt: '' }), h('h1', D.me.first ? `Hello, ${D.me.first}` : 'Lance')), upd ? updateCard() : null,
     h('div.card.run', h('button.btn.main', { onclick: () => run(ready()), disabled: !r.length }, r.length ? `Run ${many(r.length, 'claim')}` : 'Nothing to file now'), h('p.soft', r.length ? `${D.auth ? 'Lance fills in, signs and sends one claim after the other. What needs you comes at the end.' : 'Lance fills in one claim after the other. You check each one and confirm it.'}${D.daily ? ' This starts by itself once a day when you open Lance.' : ''}` : 'Tick the lawsuits that fit you, and they show up here.')),
-    h('div.nums', h('div', h('b', done), h('span.soft.small', 'filed')), h('div', h('b', wait), h('span.soft.small', 'need you')), h('div', h('b', next ? (days(next.due) || 'Today') : '0'), h('span.soft.small', next && !days(next.due) ? 'next deadline' : 'days to the next deadline'))),
+    h('div.nums', h('div', h('b', done), h('span.soft.small', 'filed')), h('div', h('b', wait), h('span.soft.small', 'need you')), h('div', h('b', next ? (days(next.due) || 'Today') : '–'), h('span.soft.small', next && !days(next.due) ? 'next deadline' : 'days to the next deadline'))),
     news.length ? h('div.card', h('h2', many(news.length, 'new lawsuit')), h('p.soft', OATH), ...cards(news.slice(0, 12), null), h('button.btn', { onclick: () => { for (const c of news) D.seen[c.id] = 1; save(); draw(); } }, 'I’ve looked at these')) : null,
     h('div.card', h('h2', 'Daily search'), h('p.soft', busySearch || (FOUND.when ? `Last search ${nice(FOUND.when)}. ${many(list().length, 'open settlement')} in the list.` : `${many(list().length, 'open settlement')} in the list.`)), busySearch ? h('div.wait', h('span', 'Searching')) : h('button.btn', { onclick: () => search(true) }, 'Search now')));
 }
