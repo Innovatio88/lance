@@ -27,14 +27,16 @@ const Vault = (() => {
       const set = x => keep(list().map(b => b.id === a.id ? { ...b, ...x } : b)), w = unseal(a.w); let bits; try { bits = await open(await pass(pw, w.psalt, w.rounds), w.key, 'key ' + a.id); } catch { const miss = a.miss + 1; set({ miss, wait: miss < 5 ? 0 : Date.now() + Math.min(3600, 15 * 2 ** (miss - 5)) * 1000 }); throw new Error('wrong'); }
       if (a.miss) set({ miss: 0, wait: 0 }); await enter(a.id, bits); try { return JSON.parse(dec.decode(await open(on.key, JSON.parse(N.load('d-' + a.id)), 'data ' + a.id))); } catch (e) { on = null; throw new Error('damaged'); } finally { new Uint8Array(bits).fill(0); }
     },
+    /** A page of a proof, encrypted with the same key as the account. */
+    hide: (n, bytes) => lock(on.key, bytes, 'paper ' + n), show: async (n, x) => new Uint8Array(await open(on.key, x, 'paper ' + n)),
     /** One save after the other, the newest state always last. */
     save(d) { const t = line.catch(() => 0).then(() => put(d)); line = t; return t; },
     async password(m, was, pw) { const a = await find(m); if (!a || a.id !== on?.id) throw new Error('wrong'); const w = unseal(a.w); let bits; try { bits = await open(await pass(was, w.psalt, w.rounds), w.key, 'key ' + a.id); } catch { throw new Error('wrong'); } const s = seal(await wrap(bits, pw, a.id)); keep(list().map(b => b.id === a.id ? { ...b, w: s } : b)); },
     async remove(m, pw) { const a = await find(m); if (!a || a.id !== on?.id) throw new Error('wrong'); const w = unseal(a.w); try { await open(await pass(pw, w.psalt, w.rounds), w.key, 'key ' + a.id); } catch { throw new Error('wrong'); } keep(list().filter(b => b.id !== a.id)); N.drop('d-' + a.id); on = null; },
     /** A copy to take to another phone or browser. Still encrypted: it opens only with the same email and password. */
-    copy() { const a = list().find(b => b.id === on?.id); return JSON.stringify({ lance: 1, id: a.id, salt: a.salt, tag: a.tag, w: unseal(a.w), data: JSON.parse(N.load('d-' + a.id)) }); },
+    copy(papers = {}) { const a = list().find(b => b.id === on?.id); return JSON.stringify({ lance: 1, id: a.id, salt: a.salt, tag: a.tag, w: unseal(a.w), data: JSON.parse(N.load('d-' + a.id)), papers }); },
     async bring(text, m, pw) { let c; try { c = JSON.parse(text); if (c.lance !== 1 || !/^[\w=-]{8,20}$/.test(c.id)) throw 0; } catch { throw new Error('file'); } if (c.tag !== await tag(c.salt, m)) throw new Error('wrong'); if (await find(m)) throw new Error('taken'); if (!(c.w.rounds >= 100000 && c.w.rounds <= 5000000)) throw new Error('file');
       let bits, d; try { bits = await open(await pass(pw, c.w.psalt, c.w.rounds), c.w.key, 'key ' + c.id); } catch { throw new Error('wrong'); } try { d = JSON.parse(dec.decode(await open(await S.importKey('raw', bits, 'AES-GCM', false, ['decrypt']), c.data, 'data ' + c.id))); } catch { throw new Error('file'); }
-      const id = b64(rnd(9)).replace(/[+/]/g, 'x'); return add(m, bits, await wrap(bits, pw, id), d, id); },
+      const id = b64(rnd(9)).replace(/[+/]/g, 'x'); const back = await add(m, bits, await wrap(bits, pw, id), d, id); for (const x of (back.papers || []).flatMap(p => p.pages)) if (typeof c.papers?.[x.n] === 'string' && /^p-[a-z0-9-]{4,30}$/.test(x.n)) await Shelf.put(x.n, c.papers[x.n]); return back; },
   };
 })();
