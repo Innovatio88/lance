@@ -1,0 +1,1 @@
+webllm.js: npm @mlc-ai/web-llm 0.2.89 (Apache-2.0). The .wasm: mlc-ai/binary-mlc-llm-libs 031aa891, v0_2_87/base/Qwen3.5-2B-q4f16_1_cs1k-webgpu.wasm. Model: huggingface.co/mlc-ai/Qwen3.5-2B-q4f16_1-MLC at dd74e9c8.
