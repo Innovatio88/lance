@@ -1,0 +1,22 @@
+:root { --ink: #eef6fa; --soft: #a9bfcb; --line: #2b5468; --deep: #071822; --card: #0f2c3d; --gold: #ffcf4a; --press: #ffe08a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--deep); color: var(--ink); font: 17px/1.55 "Segoe UI", system-ui, Roboto, sans-serif; }
+main { max-width: 880px; margin: 0 auto; padding: 56px 24px 48px; }
+header { display: flex; align-items: center; gap: 24px; margin-bottom: 36px; }
+header img { flex: none; border-radius: 22px; }
+h1 { font-size: 42px; line-height: 1.1; margin: 0 0 6px; }
+header p { margin: 0; max-width: 32em; color: var(--soft); }
+h2 { font-size: 22px; margin: 32px 0 4px; } article h2 { margin-top: 0; }
+.get { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+article.first { border-color: var(--gold); }
+article p { margin: 0 0 10px; } article p:last-child { margin: 0; }
+.soft { color: var(--soft); font-size: 15px; }
+.button { display: block; margin: 18px 0; padding: 15px 18px; border-radius: 14px; background: var(--gold); color: #0b2433; font-weight: 700; text-align: center; text-decoration: none; }
+.button:hover { background: var(--press); }
+.button.second { background: none; border: 2px solid var(--gold); padding: 13px 16px; color: var(--gold); } .button.second:hover { background: #17394c; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+ul, ol { margin: 10px 0 0; padding-left: 24px; } li { margin: 6px 0; } li::marker { color: var(--gold); }
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+summary { cursor: pointer; padding: 6px 0; } code { font: 13px/1.5 Consolas, monospace; overflow-wrap: anywhere; }
+@media (max-width: 680px) { main { padding: 32px 18px 40px; } header { gap: 16px; align-items: flex-start; margin-bottom: 28px; } header img { width: 68px; height: 68px; } h1 { font-size: 34px; } .get { grid-template-columns: 1fr; } }
