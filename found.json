@@ -1,6 +1,39 @@
 {
- "when": "2026-12-31",
- "found": [],
+ "when": "2027-01-01",
+ "found": [
+  {
+   "id": "f-californiamattresspricingsettlement.com",
+   "n": "Puffy mattress discounts",
+   "who": "The settlement benefits consumers who purchased one or more mattresses advertised at a discount from puffy.com while in California between July 29, 2021, and Aug. 28, 2026.",
+   "pay": "$110 for each qualifying mattress order",
+   "proof": "Puffy.com order number(s)",
+   "due": "2027-01-05",
+   "hear": "",
+   "site": "https://www.californiamattresspricingsettlement.com/",
+   "form": "https://www.californiamattresspricingsettlement.com/submit-claim",
+   "hosts": [
+    "californiamattresspricingsettlement.com"
+   ],
+   "from": "https://topclassactions.com/lawsuit-settlements/2-3m-puffy-mattress-discounts-class-action-settlement/",
+   "by": "Top Class Actions"
+  },
+  {
+   "id": "f-abprivacysettlement.pnclassaction.com",
+   "n": "Genesys data privacy",
+   "who": "The settlement benefits California residents who communicated with the National Domestic Violence Hotline through any channel between April 11, 2023, and Jan. 29, 2027.",
+   "pay": "An estimated $390",
+   "proof": "N/A",
+   "due": "2027-01-29",
+   "hear": "",
+   "site": "https://abprivacysettlement.pnclassaction.com/",
+   "form": "",
+   "hosts": [
+    "abprivacysettlement.pnclassaction.com"
+   ],
+   "from": "https://topclassactions.com/lawsuit-settlements/2-5m-genesys-data-privacy-class-action-settlement/",
+   "by": "Top Class Actions"
+  }
+ ],
  "known": {
   "shandagamessecuritiessettlement.com": "2027-01-07",
   "ameritrademergerlitigation.com": "2027-01-14",
@@ -125,7 +158,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.7tabzsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "krave": {
    "hear": "2027-04-16",
@@ -134,7 +167,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.kravekratomsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "teaca": {
    "hear": "2027-05-17",
@@ -143,7 +176,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.teaclassaction.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "teany": {
    "hear": "2027-06-28",
@@ -152,7 +185,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.nyteaclassaction.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "merrill": {
    "hear": "2027-03-12",
@@ -161,7 +194,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.mlretirementaccountlitigation.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "amazon": {
    "hear": "2027-06-21",
@@ -170,7 +203,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.returnsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "retina": {
    "hear": "2027-03-02",
@@ -179,7 +212,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.retinasettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "upgrade": {
    "hear": "2027-03-10",
@@ -188,7 +221,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.upgradewebsitesettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "expressvpn": {
    "hear": "2027-02-19",
@@ -197,7 +230,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.marinvpnsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "uihome": {
    "hear": "2027-01-19",
@@ -206,7 +239,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.homecaredataincident.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "yuma": {
    "hear": "2027-03-01",
@@ -215,7 +248,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.yumasettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "bms": {
    "hear": "2027-02-26",
@@ -224,7 +257,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.bmsdataincidentsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "disa": {
    "hear": "2027-03-02",
@@ -233,7 +266,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.disasettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "columbia": {
    "hear": "2027-02-23",
@@ -242,7 +275,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.columbiauniversitydatasettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "vna": {
    "hear": "2027-03-08",
@@ -251,7 +284,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.vnaoftexasdatasettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "cbiz": {
    "hear": "2027-04-15",
@@ -260,7 +293,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.moveitsettlementcbiz.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "essex": {
    "hear": "",
@@ -269,7 +302,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.essexsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "hondapump": {
    "hear": "2027-02-18",
@@ -278,7 +311,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.settlement-claims.com/hondafuelpump/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "allstateaz": {
    "hear": "2026-12-15",
@@ -287,7 +320,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.hernandezdepreciationsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "realpage": {
    "hear": "2026-10-15",
@@ -296,7 +329,7 @@
    "news": "The Court has entered final approval of a $359,925,000 Settlement Fund, consisting of settlements (“Settlements”) that have been reached with certain Defendants named in this litigation (the “Settling Defendants”). 1 Settling Defendants have also agreed to change their…",
    "pay": "",
    "site": "https://www.realpagerentalsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "border": {
    "hear": "2027-07-23",
@@ -305,7 +338,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.familyseparationsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "booking": {
    "hear": "2026-12-16",
@@ -314,7 +347,7 @@
    "news": "On December 16, 2026 , the Court granted Final Approval of the Settlement.",
    "pay": "",
    "site": "https://www.centralbookingsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "deere": {
    "hear": "2027-01-19",
@@ -323,7 +356,7 @@
    "news": "",
    "pay": "",
    "site": "https://www.deererepairsettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "statefarm": {
    "hear": "2027-02-25",
@@ -332,7 +365,7 @@
    "news": "The Court has granted preliminary approval of the Class Action Settlement.",
    "pay": "",
    "site": "https://www.nationalsf8200settlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
   },
   "unfi": {
    "hear": "2027-02-25",
@@ -341,7 +374,16 @@
    "news": "",
    "pay": "",
    "site": "https://www.unfisecuritiessettlement.com/",
-   "seen": "2026-12-31"
+   "seen": "2027-01-01"
+  },
+  "f-californiamattresspricingsettlement.com": {
+   "hear": "2027-02-19",
+   "stage": "",
+   "at": "",
+   "news": "",
+   "pay": "",
+   "site": "https://www.californiamattresspricingsettlement.com/",
+   "seen": "2027-01-01"
   }
  }
 }
